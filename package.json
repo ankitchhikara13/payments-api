@@ -6,7 +6,7 @@
     "test": "node ci/check.mjs"
   },
   "dependencies": {
-    "@br-demo/date-utils": "^1.4.0",
+    "@br-demo/date-utils": "1.4.2",
     "express": "^4.21.0"
   }
 }
